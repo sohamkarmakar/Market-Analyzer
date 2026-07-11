@@ -92,7 +92,15 @@ class AuthManager:
             st.rerun() # Rerun to update UI state immediately
             return True
 
-        # 3. Final Fallback Message
+        # 3. Render Credentials Login as fallback/alternative if available
+        if self.authenticator:
+            st.markdown("---")
+            st.markdown('<div style="text-align:center;margin: 20px 0;"><h5 style="color:#888;">Or Sign In with Username</h5></div>', unsafe_allow_html=True)
+            self.authenticator.login()
+            if st.session_state.get('authentication_status'):
+                return True
+
+        # 4. Final Fallback Message
         if not st.session_state.get('authentication_status'):
             # Only show message if we are not authenticated
             return False
