@@ -1,0 +1,84 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+# Allow frontend source lib directories (not Python lib folders)
+!pledge_rover/frontend/src/lib/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+.env.local
+
+# Reports and outputs (generated files only)
+reports/*.txt
+reports/*.html
+reports/*.pdf
+
+# Uploads (user data only)
+uploads/*.csv
+
+# Logs and metrics
+logs/
+*.log
+metrics/
+metrics_*.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Artifacts (except examples)
+!test_portfolio.csv
+!Portfolio.csv.example
+
+# Data Storage
+/data/
+!/data/backtest_registry.json
+!investcraft/frontend/src/data/
+
+# Node & Jest Testing Artifacts
+node_modules/
+coverage/
+*test_output*.txt
+*test_log*.txt
+*test_failure*.txt
+*test_results*.txt
+*test_errors*.txt
+*loc.txt
