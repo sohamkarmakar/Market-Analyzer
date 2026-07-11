@@ -9,7 +9,7 @@ google-genai>=1.56.0
 langchain-google-genai~=4.2.0
 
 # Frontend UI
-streamlit>=1.52.0
+streamlit>=1.59.1
 streamlit-authenticator>=0.4.2
 streamlit-oauth>=0.1.11
 plotly>=6.5.0
