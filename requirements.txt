@@ -11,7 +11,7 @@ langchain-google-genai~=4.2.0
 # Frontend UI
 streamlit>=1.59.1
 streamlit-authenticator>=0.4.2
-streamlit-oauth>=0.1.14
+streamlit-oauth==0.1.11
 plotly>=6.5.0
 matplotlib>=3.10.8
 seaborn>=0.13.2
