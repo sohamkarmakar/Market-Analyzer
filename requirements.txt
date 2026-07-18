@@ -20,7 +20,7 @@ Pillow>=11.3.0
 # Data, Analytics & Scraping
 pandas>=2.2.3
 numpy>=2.1.1
-scipy>=1.15.2
+scipy>=1.18.0
 yfinance>=0.2.66
 nselib>=1.9
 nsepython>=2.97
