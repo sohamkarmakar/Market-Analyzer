@@ -18,7 +18,7 @@ seaborn>=0.13.2
 Pillow>=11.3.0
 
 # Data, Analytics & Scraping
-pandas>=2.2.3
+pandas>=3.0.3
 numpy>=2.1.1
 scipy>=1.15.2
 yfinance>=0.2.66
